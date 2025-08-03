@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CryptoHub – Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 1rem;
+      }
+      th, td {
+        padding: 0.75rem 1rem;
+        text-align: left;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      }
+      th {
+        color: var(--primary-color);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navigation bar -->
+    <nav>
+      <div class="logo">
+        <img src="6e3c4637-8101-4f30-9514-8ef5dec5e999.png" alt="CryptoHub Logo" />
+        <span>CryptoHub</span>
+      </div>
+      <ul>
+        <li><a href="index.html">Startseite</a></li>
+        <li><a href="markets.html">Märkte</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </nav>
+
+    <section class="section">
+      <h1>Portfolio</h1>
+      <!--
+        When a user is not logged in, a login prompt will be shown here
+        dynamically via portfolio.js. After logging in the portfolio
+        builder will appear allowing users to construct their own holdings.
+      -->
+      <div id="portfolio-login-message"></div>
+      <!-- The builder UI for adding and removing coins will be injected here -->
+      <div id="portfolio-builder"></div>
+      <!-- The portfolio table is hidden until holdings have been added -->
+      <table id="portfolio-table" style="width: 100%; border-collapse: collapse; margin-top: 1rem; display: none;">
+        <thead>
+          <tr>
+            <th>Coin</th>
+            <th>Menge</th>
+            <th>Preis (USD)</th>
+            <th>Wert (USD)</th>
+          </tr>
+        </thead>
+        <tbody id="portfolio-body">
+          <!-- Portfolio rows will be injected here -->
+        </tbody>
+      </table>
+      <p id="portfolio-error" style="color: #ff6b6b; margin-top: 1rem"></p>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      © 2025 CryptoHub – Alle Rechte vorbehalten.
+    </footer>
+
+    <script src="portfolio.js"></script>
+  </body>
+</html>
